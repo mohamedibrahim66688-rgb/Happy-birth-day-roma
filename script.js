@@ -26,43 +26,39 @@ function balloons() {
 if (document.querySelector('.hero')) confetti();
 
 const entranceScreen = document.getElementById('entranceScreen');
-const enterSiteButton = document.getElementById('enterSite');
-if (entranceScreen && enterSiteButton) {
-  enterSiteButton.addEventListener('click', () => {
+const entranceForm = document.getElementById('entranceForm');
+if (entranceScreen && entranceForm) {
+  const sitePassword = document.getElementById('sitePassword');
+  const entranceError = document.getElementById('entranceError');
+  const homeMusic = document.getElementById('homeMusic');
+  const homeSongFrame = document.getElementById('homeSongFrame');
+
+  entranceForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    if (sitePassword.value.trim() !== '25122006❤️') {
+      entranceError.textContent = 'كلمة السر مش صحيحة، حاولي تاني ♡';
+      sitePassword.select();
+      return;
+    }
+
     entranceScreen.classList.add('is-hidden');
     entranceScreen.setAttribute('aria-hidden', 'true');
+    homeMusic.classList.remove('hidden');
+    homeSongFrame.src = 'https://www.youtube-nocookie.com/embed/wNut8QshEx0?autoplay=1&start=10&playsinline=1&rel=0';
     document.querySelector('.hero .btn').focus();
+    confetti();
   });
 }
 
 const giftBtn = document.getElementById('giftBtn');
 if (giftBtn) {
-  const passwordForm = document.getElementById('passwordForm');
-  const passwordInput = document.getElementById('giftPassword');
-  const passwordError = document.getElementById('passwordError');
   const giftMsg = document.getElementById('giftMsg');
-  const musicPlayer = document.getElementById('musicPlayer');
-  const songFrame = document.getElementById('songFrame');
 
   giftBtn.addEventListener('click', () => {
-    passwordForm.classList.remove('hidden');
-    giftBtn.disabled = true;
-    passwordInput.focus();
-  });
-
-  passwordForm.addEventListener('submit', (event) => {
-    event.preventDefault();
-
-    if (passwordInput.value.trim() !== '25122006❤️') {
-      passwordError.textContent = 'كلمة السر مش صحيحة، حاولي تاني ♡';
-      passwordInput.select();
-      return;
-    }
-
-    passwordForm.classList.add('hidden');
     giftMsg.classList.remove('hidden');
-    musicPlayer.classList.remove('hidden');
-    songFrame.src = 'https://www.youtube-nocookie.com/embed/wNut8QshEx0?autoplay=1&start=10&playsinline=1&rel=0';
+    giftBtn.disabled = true;
+    giftBtn.textContent = 'اتفتحت المفاجأة ♡';
     balloons();
     confetti();
   });

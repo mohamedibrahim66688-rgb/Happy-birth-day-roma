@@ -359,7 +359,7 @@ h2 {
   box-shadow: var(--shadow);
 }
 
-.password-form {
+.entrance-form {
   display: grid;
   width: min(440px, 100%);
   gap: 14px;
@@ -371,12 +371,12 @@ h2 {
   box-shadow: var(--shadow);
 }
 
-.password-form label {
+.entrance-form label {
   color: var(--plum-deep);
   font-weight: 700;
 }
 
-.password-form input {
+.entrance-form input {
   width: 100%;
   min-height: 52px;
   padding: 12px 16px;
@@ -388,12 +388,12 @@ h2 {
   text-align: center;
 }
 
-.password-form input:focus {
+.entrance-form input:focus {
   border-color: var(--rose);
   outline: 3px solid rgba(199, 127, 152, .16);
 }
 
-.password-form .btn { justify-self: center; margin-top: 0; }
+.entrance-form .btn { justify-self: center; margin-top: 0; }
 
 .form-error {
   min-height: 1.5em;

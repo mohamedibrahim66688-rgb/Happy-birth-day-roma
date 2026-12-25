@@ -12,8 +12,13 @@
       <div class="entrance-mark" aria-hidden="true">♡</div>
       <p class="eyebrow">مفاجأة صغيرة مستنياكي</p>
       <h1 id="entranceTitle">كل سنة وانتي طيبة<br><span>يا مريم</span></h1>
-      <p>يومك أحلى بوجودك، واللي جاي كله معمول بحب عشانك.</p>
-      <button class="btn" id="enterSite" type="button" autofocus>ادخلي يا مريم <span aria-hidden="true">✦</span></button>
+      <p>اكتبي كلمة السر عشان تدخلي المفاجأة.</p>
+      <form id="entranceForm" class="entrance-form">
+        <label for="sitePassword">كلمة السر</label>
+        <input id="sitePassword" name="password" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="25122006❤️" required>
+        <button class="btn" type="submit">افتحي الموقع <span aria-hidden="true">✦</span></button>
+        <p id="entranceError" class="form-error" role="status" aria-live="polite"></p>
+      </form>
     </div>
   </section>
   <nav class="site-nav" aria-label="التنقل الرئيسي">
@@ -33,6 +38,13 @@
     <p class="hero-copy">لأحلى صاحبة في الدنيا، جهزتلك رحلة صغيرة مليانة حب وذكريات حلوة.</p>
     <a class="btn" href="why.html">يلا نبدأ <span aria-hidden="true">←</span></a>
   </main>
+  <section id="homeMusic" class="music-player hidden" aria-label="أغنية عيد الميلاد">
+    <h2>أغنيتنا ♡</h2>
+    <div class="video-frame">
+      <iframe id="homeSongFrame" title="أغنية عيد الميلاد" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p>الأغنية بتبدأ من الثانية 10. لو ما اشتغلتش تلقائي، دوسي تشغيل ♡</p>
+  </section>
   <footer>بكل الحب، يومك سعيد يا مريم ♡</footer>
   <script src="script.js"></script>
 </body>
