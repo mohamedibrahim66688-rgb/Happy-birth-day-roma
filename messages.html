@@ -7,20 +7,29 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <a href="index.html">الرئيسية</a>
-    <a href="why.html">ليه مريم</a>
-    <a href="messages.html" class="active">رسايل</a>
-    <a href="gift.html">هدية</a>
-    <a href="finale.html">الختام</a>
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
+    <a class="nav-brand" href="index.html">مريم <span>♡</span></a>
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="why.html">ليه مريم</a>
+      <a href="messages.html" class="active" aria-current="page">رسايل</a>
+      <a href="gift.html">هدية</a>
+      <a href="finale.html">الختام</a>
+    </div>
   </nav>
   <main>
-    <h2>رسايل ليكي 💌</h2>
+    <header class="page-heading">
+      <p class="eyebrow">من قلبي ليكي</p>
+      <h1>رسايل ليكي 💌</h1>
+      <p class="page-intro">تمنيات بسيطة بس طالعة من القلب، عشان سنتك الجديدة تكون أجمل.</p>
+    </header>
     <div class="cards">
-      <div class="card">أتمنالك سنة مليانة ضحك وفرح.</div>
-      <div class="card">ربنا يحقق كل أحلامك.</div>
-      <div class="card">أنا محظوظ إنك صاحبتي.</div>
+      <article class="card"><span class="card-icon" aria-hidden="true">☼</span><span>أتمنالك سنة مليانة ضحك وفرح.</span></article>
+      <article class="card"><span class="card-icon" aria-hidden="true">✧</span><span>ربنا يحقق كل أحلامك.</span></article>
+      <article class="card"><span class="card-icon" aria-hidden="true">♡</span><span>أنا محظوظ إنك صاحبتي.</span></article>
     </div>
+    <p class="next-step"><a href="gift.html">جاهزة لهديتك؟ ←</a></p>
   </main>
+  <footer>بكل الحب، يومك سعيد يا مريم ♡</footer>
 </body>
 </html>

@@ -7,20 +7,29 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <a href="index.html">الرئيسية</a>
-    <a href="why.html" class="active">ليه مريم</a>
-    <a href="messages.html">رسايل</a>
-    <a href="gift.html">هدية</a>
-    <a href="finale.html">الختام</a>
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
+    <a class="nav-brand" href="index.html">مريم <span>♡</span></a>
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="why.html" class="active" aria-current="page">ليه مريم</a>
+      <a href="messages.html">رسايل</a>
+      <a href="gift.html">هدية</a>
+      <a href="finale.html">الختام</a>
+    </div>
   </nav>
   <main>
-    <h2>ليه مريم أحسن صاحبة؟</h2>
+    <header class="page-heading">
+      <p class="eyebrow">حاجات صغيرة بتخليكي مميزة</p>
+      <h1>ليه مريم أحسن صاحبة؟</h1>
+      <p class="page-intro">في أسباب كتير، ودي بس كام حاجة من الحاجات اللي بحبها فيكي.</p>
+    </header>
     <div class="cards">
-      <div class="card">بتسمع كل أسراري 🤫</div>
-      <div class="card">بتضحك على نكتي الوحشة 😂</div>
-      <div class="card">دايمًا موجودة وقت ما أحتاجها 💛</div>
+      <article class="card"><span class="card-icon" aria-hidden="true">♡</span><span>بتسمعي كل أسراري 🤫</span></article>
+      <article class="card"><span class="card-icon" aria-hidden="true">✦</span><span>بتضحكي على نكتي الوحشة 😂</span></article>
+      <article class="card"><span class="card-icon" aria-hidden="true">✧</span><span>دايمًا موجودة وقت ما أحتاجك 💛</span></article>
     </div>
+    <p class="next-step"><a href="messages.html">لسه في كلام حلو ليكي ←</a></p>
   </main>
+  <footer>بكل الحب، يومك سعيد يا مريم ♡</footer>
 </body>
 </html>

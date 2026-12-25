@@ -1,6 +1,6 @@
 function confetti() {
-  const colors = ['#ff7eb6', '#ffd35c', '#7ad7f0', '#b28dff', '#8be28b'];
-  for (let i = 0; i < 80; i++) {
+  const colors = ['#c77f98', '#ba9b61', '#d9c8e4', '#f3dce3', '#765c82'];
+  for (let i = 0; i < 55; i++) {
     const p = document.createElement('div');
     p.className = 'confetti-piece';
     p.style.left = Math.random() * 100 + 'vw';

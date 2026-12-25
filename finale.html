@@ -7,23 +7,29 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <a href="index.html">الرئيسية</a>
-    <a href="why.html">ليه مريم</a>
-    <a href="messages.html">رسايل</a>
-    <a href="gift.html">هدية</a>
-    <a href="finale.html" class="active">الختام</a>
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
+    <a class="nav-brand" href="index.html">مريم <span>♡</span></a>
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="why.html">ليه مريم</a>
+      <a href="messages.html">رسايل</a>
+      <a href="gift.html">هدية</a>
+      <a href="finale.html" class="active" aria-current="page">الختام</a>
+    </div>
   </nav>
   <main class="center">
-    <h2>اطفي الشمعة وتمني أمنية 🎂</h2>
-    <div class="cake">
+    <p class="eyebrow">آخر أمنية في يومك</p>
+    <h1>اطفي الشمعة<br>وتمني أمنية 🎂</h1>
+    <div class="cake" aria-hidden="true">
       <div id="flame" class="flame"></div>
       <div class="candle"></div>
       <div class="layer"></div>
     </div>
-    <button class="btn" id="blowBtn">انفخي الشمعة</button>
-    <p id="wishMsg" class="hidden">اتمنيتي؟ ان شاء الله تتحقق! ✨</p>
+    <button class="btn" id="blowBtn" type="button">انفخي الشمعة <span aria-hidden="true">✦</span></button>
+    <p id="wishMsg" class="hidden reveal" aria-live="polite">اتمنيتي؟ إن شاء الله تتحقق! ✨</p>
+    <p class="next-step"><a href="index.html">ارجعي للبداية ♡</a></p>
   </main>
+  <footer>بكل الحب، يومك سعيد يا مريم ♡</footer>
   <script src="script.js"></script>
 </body>
 </html>

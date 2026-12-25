@@ -7,18 +7,25 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <a href="index.html">الرئيسية</a>
-    <a href="why.html">ليه مريم</a>
-    <a href="messages.html">رسايل</a>
-    <a href="gift.html" class="active">هدية</a>
-    <a href="finale.html">الختام</a>
+  <nav class="site-nav" aria-label="التنقل الرئيسي">
+    <a class="nav-brand" href="index.html">مريم <span>♡</span></a>
+    <div class="nav-links">
+      <a href="index.html">الرئيسية</a>
+      <a href="why.html">ليه مريم</a>
+      <a href="messages.html">رسايل</a>
+      <a href="gift.html" class="active" aria-current="page">هدية</a>
+      <a href="finale.html">الختام</a>
+    </div>
   </nav>
   <main class="center">
-    <h2>في هدية ليكي 🎁</h2>
-    <button class="btn" id="giftBtn">افتحي هديتك</button>
-    <p id="giftMsg" class="hidden">انتي أغلى هدية في حياتي، كل سنة وانتي طيبة! 💖</p>
+    <p class="eyebrow">مفاجأة صغيرة مستنياكي</p>
+    <h1>في هدية ليكي 🎁</h1>
+    <div class="gift-illustration" aria-hidden="true">🎁</div>
+    <button class="btn" id="giftBtn" type="button">افتحي هديتك <span aria-hidden="true">✦</span></button>
+    <p id="giftMsg" class="hidden reveal" aria-live="polite">انتي أغلى هدية في حياتي، كل سنة وانتي طيبة! 💖</p>
+    <p class="next-step"><a href="finale.html">نروح للختام؟ ←</a></p>
   </main>
+  <footer>بكل الحب، يومك سعيد يا مريم ♡</footer>
   <script src="script.js"></script>
 </body>
 </html>
