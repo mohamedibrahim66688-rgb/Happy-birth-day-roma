@@ -44,6 +44,61 @@ body::after {
 body::before { top: 9rem; right: -14rem; }
 body::after { bottom: -13rem; left: -12rem; width: 24rem; height: 24rem; }
 
+.entrance-screen {
+  position: fixed;
+  z-index: 30;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 15% 15%, rgba(243, 220, 227, .88), transparent 30rem),
+    radial-gradient(ellipse at 85% 85%, rgba(231, 223, 239, .9), transparent 32rem),
+    #fbf8f3;
+  transition: opacity .5s ease, visibility .5s ease;
+}
+
+.entrance-screen.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.entrance-card {
+  width: min(560px, 100%);
+  padding: clamp(30px, 7vw, 58px) 24px;
+  border: 1px solid rgba(255, 255, 255, .9);
+  border-radius: 32px;
+  background: rgba(255, 253, 249, .78);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(16px);
+}
+
+.entrance-mark {
+  display: grid;
+  width: 76px;
+  aspect-ratio: 1;
+  place-items: center;
+  margin: 0 auto 24px;
+  border: 1px solid rgba(186, 155, 97, .38);
+  border-radius: 26px;
+  background: linear-gradient(145deg, #fff8f6, #f0e8f3);
+  color: var(--rose);
+  font-size: 2rem;
+  transform: rotate(-8deg);
+}
+
+.entrance-card h1 { font-size: clamp(2.5rem, 8vw, 4.2rem); }
+
+.entrance-card > p:not(.eyebrow) {
+  max-width: 400px;
+  margin: 18px auto 0;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.entrance-card .btn { margin-top: 26px; }
+
 .site-nav {
   position: sticky;
   z-index: 10;

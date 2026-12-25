@@ -25,6 +25,16 @@ function balloons() {
 
 if (document.querySelector('.hero')) confetti();
 
+const entranceScreen = document.getElementById('entranceScreen');
+const enterSiteButton = document.getElementById('enterSite');
+if (entranceScreen && enterSiteButton) {
+  enterSiteButton.addEventListener('click', () => {
+    entranceScreen.classList.add('is-hidden');
+    entranceScreen.setAttribute('aria-hidden', 'true');
+    document.querySelector('.hero .btn').focus();
+  });
+}
+
 const giftBtn = document.getElementById('giftBtn');
 if (giftBtn) {
   const passwordForm = document.getElementById('passwordForm');
