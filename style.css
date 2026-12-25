@@ -1,0 +1,58 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(135deg, #ffe0f0, #fff3c4, #d6f0ff);
+  min-height: 100vh;
+  color: #4a2c5a;
+  text-align: center;
+  overflow-x: hidden;
+}
+nav {
+  display: flex; justify-content: center; flex-wrap: wrap;
+  gap: 8px; padding: 14px; background: rgba(255,255,255,.6);
+}
+nav a {
+  text-decoration: none; color: #7a3d8f; padding: 8px 16px;
+  border-radius: 20px; font-weight: bold;
+}
+nav a.active, nav a:hover { background: #ff7eb6; color: #fff; }
+main { padding: 40px 20px; }
+.hero { padding-top: 100px; }
+h1 { font-size: 2.6rem; margin-bottom: 16px; }
+h2 { font-size: 2rem; margin-bottom: 28px; }
+.btn {
+  display: inline-block; margin-top: 24px; padding: 14px 32px;
+  background: #ff7eb6; color: #fff; border: none; border-radius: 30px;
+  font-size: 1.1rem; cursor: pointer; text-decoration: none;
+  transition: transform .2s;
+}
+.btn:hover { transform: scale(1.08); }
+.cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+.card {
+  width: 240px; padding: 30px 20px; background: #fff;
+  border-radius: 20px; box-shadow: 0 6px 18px rgba(0,0,0,.12);
+  font-size: 1.1rem; transition: transform .4s;
+}
+.card:hover { transform: rotateY(12deg) scale(1.05); }
+.hidden { display: none; }
+.center p { margin-top: 24px; font-size: 1.4rem; }
+.confetti-piece {
+  position: fixed; top: -20px; width: 10px; height: 14px;
+  animation: fall linear forwards; z-index: 5;
+}
+@keyframes fall { to { transform: translateY(110vh) rotate(720deg); } }
+.balloon {
+  position: fixed; bottom: -80px; font-size: 3rem;
+  animation: rise 4s ease-in forwards;
+}
+@keyframes rise { to { transform: translateY(-120vh); } }
+.cake { position: relative; width: 160px; margin: 40px auto 0; }
+.layer { height: 70px; background: #ff9ecb; border-radius: 12px; }
+.candle { width: 14px; height: 40px; background: #ffd35c; margin: 0 auto; }
+.flame {
+  width: 14px; height: 22px; margin: 0 auto;
+  background: orange; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  animation: flicker .4s infinite alternate;
+}
+.flame.out { visibility: hidden; }
+@keyframes flicker { to { transform: scale(1.15); } }
