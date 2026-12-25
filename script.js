@@ -27,8 +27,32 @@ if (document.querySelector('.hero')) confetti();
 
 const giftBtn = document.getElementById('giftBtn');
 if (giftBtn) {
+  const passwordForm = document.getElementById('passwordForm');
+  const passwordInput = document.getElementById('giftPassword');
+  const passwordError = document.getElementById('passwordError');
+  const giftMsg = document.getElementById('giftMsg');
+  const musicPlayer = document.getElementById('musicPlayer');
+  const songFrame = document.getElementById('songFrame');
+
   giftBtn.addEventListener('click', () => {
-    document.getElementById('giftMsg').classList.remove('hidden');
+    passwordForm.classList.remove('hidden');
+    giftBtn.disabled = true;
+    passwordInput.focus();
+  });
+
+  passwordForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    if (passwordInput.value.trim() !== '25122006❤️') {
+      passwordError.textContent = 'كلمة السر مش صحيحة، حاولي تاني ♡';
+      passwordInput.select();
+      return;
+    }
+
+    passwordForm.classList.add('hidden');
+    giftMsg.classList.remove('hidden');
+    musicPlayer.classList.remove('hidden');
+    songFrame.src = 'https://www.youtube-nocookie.com/embed/wNut8QshEx0?autoplay=1&start=10&playsinline=1&rel=0';
     balloons();
     confetti();
   });

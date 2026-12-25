@@ -22,7 +22,20 @@
     <h1>في هدية ليكي 🎁</h1>
     <div class="gift-illustration" aria-hidden="true">🎁</div>
     <button class="btn" id="giftBtn" type="button">افتحي هديتك <span aria-hidden="true">✦</span></button>
+    <form id="passwordForm" class="password-form hidden">
+      <label for="giftPassword">اكتبي كلمة السر عشان تفتحي المفاجأة</label>
+      <input id="giftPassword" name="password" type="text" dir="ltr" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="25122006❤️" required>
+      <button class="btn" type="submit">افتحي المفاجأة</button>
+      <p id="passwordError" class="form-error" role="status" aria-live="polite"></p>
+    </form>
     <p id="giftMsg" class="hidden reveal" aria-live="polite">انتي أغلى هدية في حياتي، كل سنة وانتي طيبة! 💖</p>
+    <section id="musicPlayer" class="music-player hidden" aria-label="أغنية عيد الميلاد">
+      <h2>أغنيتنا ♡</h2>
+      <div class="video-frame">
+        <iframe id="songFrame" title="أغنية عيد الميلاد" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <p>الأغنية بتبدأ من الثانية 10. لو ما اشتغلتش تلقائي، دوسي تشغيل ♡</p>
+    </section>
     <p class="next-step"><a href="finale.html">نروح للختام؟ ←</a></p>
   </main>
   <footer>بكل الحب، يومك سعيد يا مريم ♡</footer>
